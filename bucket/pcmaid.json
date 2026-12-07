@@ -1,0 +1,16 @@
+{
+    "version": "1.2.0",
+    "description": "Free, safe Windows PC cleanup. Removes only what is safe and backs up anything that needs review first.",
+    "homepage": "https://cleanmypc.theknowledgeformula.com",
+    "license": "Freeware",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/OurAIFactory/pcmaid-releases/releases/download/v1.2.0/PCMaid.exe",
+            "hash": "695560bf8cf08701238f36757037e417577a62d23ad05a130bdbc1d5fee37243"
+        }
+    },
+    "bin": "PCMaid.exe",
+    "shortcuts": [["PCMaid.exe", "PCMaid"]],
+    "checkver": { "url": "https://github.com/OurAIFactory/pcmaid-releases/releases/latest", "regex": "tag/v([\\d.]+)" },
+    "autoupdate": { "architecture": { "64bit": { "url": "https://github.com/OurAIFactory/pcmaid-releases/releases/download/v$version/PCMaid.exe" } } }
+}
